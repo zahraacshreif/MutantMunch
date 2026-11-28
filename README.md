@@ -73,4 +73,3 @@ The Phase III discount code `MUTANT10` is seeded with its specified expiry of 31
 - The application can serve HTTPS when certificate files are supplied. Coursework verification used a local HTTP instance.
 - HTTP integration verification exercised authorization, account creation, cash and simulated online checkout, early edits, post-acceptance restrictions, delivery, reviews, manager actions, audit entries, and concurrent checkout retries. This verification covers a subset of the 78 Phase III test cases.
 
-For the Phase IV submission, the team’s GitHub repository URL and OpenProject export must come from the team’s actual repository and board. Team commits, pull requests, issue history, and task assignments should reflect actual contributions.
