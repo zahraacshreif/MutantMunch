@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Swamp Beast Spaghetti",
+    "price": 2400,
+    "description": "Wildly twisted green spaghetti coated in fragrant pesto and deep forest flavors.",
+    "ingredients": "Spaghetti, basil pesto, roasted mushrooms, caramelized onions, parmesan, herb oil, black pepper.",
+    "allergens": "Wheat (spaghetti), milk (parmesan). Confirm the pesto ingredients.",
+    "category": "dish",
+    "image": "/static/swamp-beast-spaghetti.jpg"
+  },
+  {
+    "name": "Crystal Fiend Ribs",
+    "price": 2800,
+    "description": "Falling-off-the-bone ribs glazed in dark berries and crowned with sparkling crystals.",
+    "ingredients": "Slow-cooked beef ribs, berry glaze, garlic, rosemary, smoked paprika, edible sugar crystals.",
+    "allergens": "Check the berry glaze and seasonings.",
+    "category": "dish",
+    "image": "/static/crystal-fiend-ribs.jpg"
+  },
+  {
+    "name": "Toxic Golem Steak",
+    "price": 3200,
+    "description": "A heavyweight flame-grilled steak with velvety mushroom sauce and herb butter.",
+    "ingredients": "Grilled sirloin, roasted baby potatoes, mushroom sauce, herb butter, charred vegetables.",
+    "allergens": "Milk (herb butter). Confirm the mushroom sauce ingredients.",
+    "category": "dish",
+    "image": "/static/toxic-golem-steak.jpg"
+  },
+  {
+    "name": "Mirelord Risotto",
+    "price": 2600,
+    "description": "A creamy, earthy risotto inspired by the enchanted depths of the mutant forest.",
+    "ingredients": "Arborio rice, wild mushrooms, truffle oil, parmesan, garlic, thyme, fresh herbs.",
+    "allergens": "Milk (parmesan).",
+    "category": "dish",
+    "image": "/static/mirelord-risotto.jpg"
+  },
+  {
+    "name": "Frost Wraith Sashimi",
+    "price": 3000,
+    "description": "Silky salmon and bright citrus presented as a mysterious frost-covered treasure.",
+    "ingredients": "Fresh sashimi-grade salmon, yuzu dressing, seaweed, edible flowers, ice presentation.",
+    "allergens": "Fish (salmon). Confirm the yuzu dressing ingredients.",
+    "category": "dish",
+    "image": "/static/frost-wraith-sashimi.jpg"
+  },
+  {
+    "name": "Blazebeast Burger",
+    "price": 2200,
+    "description": "A fire-kissed burger stacked with smoky cheddar, heat, and serious attitude.",
+    "ingredients": "Brioche bun, grilled beef patty, smoked cheddar, chili sauce, lettuce, pickles, crispy onions.",
+    "allergens": "Wheat (brioche), milk (cheddar). Confirm bun, sauce, and topping ingredients.",
+    "category": "dish",
+    "image": "/static/blazebeast-burger.jpg"
+  },
+  {
+    "name": "Venom Hunter Tacos",
+    "price": 2000,
+    "description": "Colorful tacos delivering crisp texture, fresh lime, and a venomous chili kick.",
+    "ingredients": "Crispy tortillas, chili-lime chicken, purple slaw, avocado cream, coriander, pickled onions.",
+    "allergens": "Confirm the tortillas and avocado cream ingredients.",
+    "category": "dish",
+    "image": "/static/venom-hunter-tacos.jpg"
+  },
+  {
+    "name": "Leviathan Tempura",
+    "price": 2800,
+    "description": "Golden, crisp deep-sea bites served with a mysterious black garlic dip.",
+    "ingredients": "Calamari tentacles, tempura batter, lemon zest, sea salt, black garlic aioli.",
+    "allergens": "Molluscs (calamari). Confirm the tempura batter and aioli ingredients.",
+    "category": "dish",
+    "image": "/static/leviathan-tempura.jpg"
+  },
+  {
+    "name": "Bog Creature Curry",
+    "price": 2400,
+    "description": "A vivid green curry with warm spice and lush jungle-inspired aromas.",
+    "ingredients": "Tender beef, green curry, coconut milk, vegetables, chili, herb rice, basil.",
+    "allergens": "Confirm the curry base ingredients.",
+    "category": "dish",
+    "image": "/static/bog-creature-curry.jpg"
+  },
+  {
+    "name": "Chimera Platter",
+    "price": 4000,
+    "description": "A magnificent feast of multiple flavors built for your wildest appetite.",
+    "ingredients": "Grilled meat cuts, mini sliders, skewers, roasted potatoes, signature sauces, salad garnish.",
+    "allergens": "Confirm the sliders, sauces, and skewers with the kitchen.",
+    "category": "dish",
+    "image": "/static/chimera-platter.jpg"
+  },
+  {
+    "name": "Toxic Elixir",
+    "price": 800,
+    "description": "Electric-green bubbles, sharp citrus, and cool mint magic.",
+    "ingredients": "Lime, sparkling water, mint syrup, green apple, edible shimmer.",
+    "allergens": "Check the syrups and edible shimmer.",
+    "category": "drink",
+    "image": "/static/toxic-elixir.jpg"
+  },
+  {
+    "name": "Bloodroot Punch",
+    "price": 900,
+    "description": "A crimson, fruit-packed punch with an irresistible ruby glow.",
+    "ingredients": "Pomegranate, cranberry, hibiscus syrup, sparkling soda, berries.",
+    "allergens": "Check the hibiscus syrup and soda.",
+    "category": "drink",
+    "image": "/static/bloodroot-punch.jpg"
+  },
+  {
+    "name": "Frostbite Fizz",
+    "price": 800,
+    "description": "Ice-blue sparkle and crisp fruity notes straight from the frostlands.",
+    "ingredients": "Lychee, blue citrus syrup, lemon soda, crushed ice.",
+    "allergens": "Check the citrus syrup and soda.",
+    "category": "drink",
+    "image": "/static/frostbite-fizz.jpg"
+  },
+  {
+    "name": "Mutant Mojito",
+    "price": 900,
+    "description": "A brilliantly green and refreshing alcohol-free mojito twist.",
+    "ingredients": "Fresh mint, lime, soda water, green sugar syrup, crushed ice.",
+    "allergens": "Check the green sugar syrup.",
+    "category": "drink",
+    "image": "/static/mutant-mojito.jpg"
+  },
+  {
+    "name": "Crystal Brew",
+    "price": 1000,
+    "description": "Purple sparkle meets sweet berries and crystalline glitter.",
+    "ingredients": "Grape juice, sparkling water, berry syrup, edible crystal sugar, ice.",
+    "allergens": "Check the berry syrup and edible crystal sugar.",
+    "category": "drink",
+    "image": "/static/crystal-brew.jpg"
+  },
+  {
+    "name": "Blaze Shot",
+    "price": 700,
+    "description": "A fiery little flavor explosion: bright mango, spice, and zing.",
+    "ingredients": "Mango juice, ginger, citrus, gentle chili syrup.",
+    "allergens": "Check the chili syrup.",
+    "category": "drink",
+    "image": "/static/blaze-shot.jpg"
+  },
+  {
+    "name": "Swamp Tonic",
+    "price": 800,
+    "description": "A moss-green botanical cooler bursting with orchard freshness.",
+    "ingredients": "Kiwi, cucumber, tonic water, lime, garden herbs.",
+    "allergens": "Check the tonic water and garnishes.",
+    "category": "drink",
+    "image": "/static/swamp-tonic.jpg"
+  },
+  {
+    "name": "Sea Wraith Water",
+    "price": 900,
+    "description": "An ocean-blue tropical refresher from the deep unknown.",
+    "ingredients": "Coconut water, blue spirulina, mint, lychee, ice.",
+    "allergens": "Coconut water is listed. Confirm the other ingredients.",
+    "category": "drink",
+    "image": "/static/sea-wraith-water.jpg"
+  },
+  {
+    "name": "Chimera Colada",
+    "price": 900,
+    "description": "A golden tropical swirl with creamy coconut and vibrant fruit.",
+    "ingredients": "Pineapple, coconut cream, passion fruit, crushed ice.",
+    "allergens": "Coconut cream is listed. Confirm the other ingredients.",
+    "category": "drink",
+    "image": "/static/chimera-colada.jpg"
+  },
+  {
+    "name": "Hunter's Ale",
+    "price": 800,
+    "description": "A rich, frothy, alcohol-free tavern-inspired signature.",
+    "ingredients": "Nonalcoholic malt soda, caramel syrup, spice essence, foamy top.",
+    "allergens": "Malt soda is listed. Confirm the grain source, gluten content, and foamy topping.",
+    "category": "drink",
+    "image": "/static/hunters-ale.jpg"
+  }
+]
